@@ -5,12 +5,13 @@
 
 **Data sets used:**
 COVID-19 Dataset, from December 2019 - Present, with a focus on March to June 2020 for the analysis of the first wave. 
-
+- Obtained from: https://www.kaggle.com/bolkonsky/covid19
 
 Pollution levels in India Dataset, from 2015 - 2020, with a focus on January 2019 - July 2020.
-- obtained from https://www.kaggle.com/rohanrao/air-quality-data-in-india
+- Obtained from https://www.kaggle.com/rohanrao/air-quality-data-in-india
 
 Country populations, updated for 2020.
+- Obtained from: https://www.kaggle.com/tanuprabhu/population-by-country-2020
 
 **Question:**
 What are a few effects and relationships between countries going under lockdown vs ones that did not go on lockdown?
