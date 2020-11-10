@@ -3,7 +3,7 @@
 **Lucia Belakova, Rayyan Chanda, Ngonidzashe Mandiveyi**
 **Data Analysis Using R**
 
-**Data sets used: **
+**Data sets used:**
 COVID-19 Dataset, from December 2019 - Present, with a focus on March to June 2020 for the analysis of the first wave. 
 
 
@@ -41,27 +41,27 @@ Change in Pollution Level
 
 _Went Under Strict Lockdown_
 
-India
-Singapore
-Italy
-New Zealand
-South Africa
-Netherlands
+* India
+* Singapore
+* Italy
+* New Zealand
+* South Africa
+* Netherlands
 
 _Went Under Moderate/Mild Lockdown_
 
-Canada
-Poland
-Australia
-The UK
-Malaysia
-Czech Republic
+* Canada
+* Poland
+* Australia
+* The UK
+* Malaysia
+* Czech Republic
 
 _Didn’t Go Under Lockdown_
 
-Sweden
-Japan
-South Korea
-Taiwan
-Tajikistan
-Brazil
+* Sweden
+* Japan
+* South Korea
+* Taiwan
+* Tajikistan
+* Brazil
